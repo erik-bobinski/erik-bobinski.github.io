@@ -1,4 +1,7 @@
 * {
+    margin: 0;
     font-family: poppins, sans-serif;
     scroll-behavior: smooth;
+    font-size: 18px;
+    font-weight: bold;
 }

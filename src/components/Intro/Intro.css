@@ -1,5 +1,13 @@
 .intro-container {
-    background-image: url('../../assets/bkg.jpg');
     min-height: 100vh;
     width: 100vw;
+    transition: background-image 0.5s ease-in-out;
+}
+
+.intro-container.dark-bg {
+    background-image: url(../../assets/bkg-dark.jpg);
+}
+
+.intro-container.light-bg {
+    background-image: url(../../assets/bkg-light.jpg);
 }
