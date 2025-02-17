@@ -25,6 +25,7 @@ export default function Navbar({ toggleBackground }) {
                 </ul>
 
                 <div className="theme-btn-wrapper">
+                    <img className="theme-icon" src={`${toggled ? "src/assets/icon-light.png" : "src/assets/icon-dark.png"}`}></img>
                     <button className={`theme-btn ${toggled ? 'toggled' : ''}`} onClick={handleClick}>
                         <div className="thumb"></div>
                     </button>
