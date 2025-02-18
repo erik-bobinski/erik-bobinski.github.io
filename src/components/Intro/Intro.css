@@ -13,3 +13,30 @@
 .intro-container.light-bg {
     background-image: url(../../assets/bkg-light.jpg);
 }
+
+.intro-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.setup-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.text-anim {
+    margin: 0;
+    padding: 0;
+}
+
+.erik-img {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+}
