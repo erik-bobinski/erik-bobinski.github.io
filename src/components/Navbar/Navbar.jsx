@@ -1,20 +1,25 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import './Navbar.css';
-import { useState } from 'react';
+import { useTheme } from '../../App'
 
-export default function Navbar({ toggleBackground }) {
-    const [toggled, setToggled] = useState(false);
+export default function Navbar() {
+    // for app-wide theme
+    const { isDarkMode, toggleTheme } = useTheme();
 
+    // for state of theme-btn
+    const [toggled, setToggled] = useState(true);
+
+    // fn of theme-btn
     const handleClick = () => {
         // toggle the slider button
         setToggled(!toggled);
 
-        // toggle the background
-        toggleBackground();
+        // toggle theme for whole app
+        toggleTheme();
     }
 
     return (
-        <nav className="navbar-wrapper">
+        <nav className={`navbar-wrapper ${isDarkMode ? 'dark' : 'light'}`}>
             <div className="navbar">
                 <a className="logo" href="#">&lt;Erik Bobinski /&gt;</a>
 
@@ -25,7 +30,8 @@ export default function Navbar({ toggleBackground }) {
                 </ul>
 
                 <div className="theme-btn-wrapper">
-                    <img className="theme-icon" src={`${toggled ? "src/assets/icon-light.png" : "src/assets/icon-dark.png"}`}></img>
+                    <img className="theme-icon" src={`src/assets/icon-${isDarkMode ? 'dark' : 'light'}.png`}></img>
+
                     <button className={`theme-btn ${toggled ? 'toggled' : ''}`} onClick={handleClick}>
                         <div className="thumb"></div>
                     </button>

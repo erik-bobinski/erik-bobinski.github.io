@@ -1,0 +1,14 @@
+.about-container {
+    transition: background-color 0.5s ease-in-out;
+}
+
+
+.about-container.dark {
+    background-color: var(--bg-dark-mode);
+    color: var(--text-dark-mode);
+}
+
+.about-container.light {
+    background-color: var(--bg-light-mode);
+    color: var(--text-light-mode);
+}

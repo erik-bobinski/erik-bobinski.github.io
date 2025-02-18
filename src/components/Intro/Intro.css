@@ -6,12 +6,16 @@
     padding: 0;
 }
 
+/* bg for dark mode */
 .intro-container.dark-bg {
     background-image: url(../../assets/bkg-dark.jpg);
+    color: var(--text-dark-mode);
 }
 
+/* bg for light mode */
 .intro-container.light-bg {
     background-image: url(../../assets/bkg-light.jpg);
+    color: var(--text-light-mode);
 }
 
 .intro-content {
@@ -39,7 +43,7 @@
     font-size: 2rem;
     padding-right: 5px;
     min-width: 356px;
-    color: rgb(0, 68, 255);
+    color: var(--violet-color);
     padding-left: 0.5rem;
 }
 
@@ -47,4 +51,13 @@
     width: 200px;
     height: auto;
     border-radius: 50%;
+}
+
+/* change img bg color based on theme */
+.intro-container.dark-bg .erik-img {
+    filter: drop-shadow(0 0 2rem white);
+}
+
+.intro-container.light-bg .erik-img {
+    filter: drop-shadow(0 0 2rem black);
 }

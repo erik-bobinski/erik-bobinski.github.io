@@ -4,6 +4,21 @@
     top: 0;
     left: 0;
     right: 0;
+    font-weight: bold;
+    transition: color 0.5s ease-in-out;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar-wrapper.dark {
+    color: var(--text-dark-mode);
+}
+
+.navbar-wrapper.light {
+    color: var(--text-light-mode);
 }
 
 .navbar {
@@ -15,11 +30,6 @@
     position: relative;
     padding: 0.5rem 1rem;
     gap: 1rem;
-}
-
-.navbar a {
-    color: white;
-    font-weight: bold;
 }
 
 .navbar a:hover {

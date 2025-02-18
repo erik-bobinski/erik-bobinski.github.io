@@ -1,3 +1,13 @@
+:root {
+    --violet-color: #646cffaa;
+
+    --bg-dark-mode: black;
+    --text-dark-mode: white;
+
+    --bg-light-mode: white;
+    --text-light-mode: black;
+}
+
 * {
     margin: 0;
     padding: 0;
