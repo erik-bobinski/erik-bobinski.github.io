@@ -54,7 +54,7 @@ export default function Intro() {
 
             <div className="intro-content">
                 <div className={`intro-text ${isDarkMode ? 'dark' : 'light'}`}>
-                    <bold>Hey, It's Erik Bobinski, I'm a </bold>
+                    <b>Hey, It's Erik Bobinski, I'm a </b>
                     <span className="animated-text">{text}{showCursor ? '|' : ''}</span>
                 </div>
 

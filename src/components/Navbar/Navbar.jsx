@@ -37,7 +37,10 @@ export default function Navbar() {
                     </button>
                 </div>
 
-                <button className="resume-btn">View Resume</button>
+                <a href="https://drive.google.com/file/d/1wu1B5orfid_TDc-uvuURZer4EDqXY6lS/view?usp=sharing"
+                    target="_blank" rel="noopener noreferrer">
+                    <button className="resume-btn">View Resume</button>
+                </a>
 
             </div>
         </nav>

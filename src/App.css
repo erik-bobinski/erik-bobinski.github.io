@@ -6,6 +6,9 @@
 
     --bg-light-mode: white;
     --text-light-mode: black;
+
+    --black-soft: #232b2b;
+    --white-soft: #f5f5f5;
 }
 
 * {

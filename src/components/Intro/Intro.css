@@ -33,7 +33,7 @@
     align-items: center;
 }
 
-.intro-text bold {
+.intro-text b {
     text-align: center;
     font-size: 1.75rem;
 }

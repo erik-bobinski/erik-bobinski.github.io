@@ -11,6 +11,7 @@
 a {
     text-decoration: none;
     color: inherit;
+    font-weight: bold;
 }
 
 .navbar-wrapper.dark {
@@ -67,18 +68,27 @@ a {
 }
 
 .theme-btn {
-    background-color: #e8e8e8;
-    transition: background-color 0.3s ease, border-color 0.3s ease;
+    transition: border-color 0.3s ease;
     cursor: pointer;
     position: relative;
     border-radius: 99px;
     width: 50px;
     height: 30px;
-    border-color: gray;
     margin-left: 5px;
+    background-color: transparent;
 }
 
-.theme-btn .thumb {
+.dark .theme-btn {
+    background-color: transparent;
+    border-color: white;
+}
+
+.light .theme-btn {
+    background-color: transparent;
+    border-color: black;
+}
+
+.thumb {
     height: 20px;
     width: 20px;
     border-radius: 99px;
@@ -91,13 +101,11 @@ a {
     transform: translateY(-50%);
 }
 
-.theme-btn.toggled {
+.light .thumb {
     background-color: black;
 }
 
-.theme-btn:hover {
-    border-color: rgb(50, 115, 255);
-}
+
 
 .theme-btn.toggled .thumb {
     left: calc(50px - 25px);
@@ -107,4 +115,14 @@ a {
     margin-left: 1rem;
     padding: 0.5rem;
     font-weight: bold;
+}
+
+.dark .resume-btn {
+    background-color: var(--white-soft);
+    color: var(--black-soft);
+}
+
+.light .resume-btn {
+    background-color: var(--black-soft);
+    color: var(--white-soft);
 }
