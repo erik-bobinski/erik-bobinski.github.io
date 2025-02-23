@@ -4,17 +4,22 @@
     transition: background-image 0.5s ease-in-out;
     margin: 0;
     padding: 0;
+    position: relative;
 }
 
 /* bg for dark mode */
 .intro-container.dark-bg {
-    background-image: url(../../assets/bkg-dark.jpg);
+    background-image:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 1) 100%),
+        url(../../assets/bkg-dark.jpg);
     color: var(--text-dark-mode);
 }
 
 /* bg for light mode */
 .intro-container.light-bg {
-    background-image: url(../../assets/bkg-light.jpg);
+    background-image:
+        linear-gradient(to bottom, rgba(255, 255, 255, 0) 60%, rgb(255, 255, 255) 100%),
+        url(../../assets/bkg-light.jpg);
     color: var(--text-light-mode);
 }
 
@@ -26,6 +31,9 @@
     gap: 8px;
     margin: 0;
     padding: 4rem 0 0 0;
+
+    /* allow drop-shadow to go seep over its container */
+    overflow: visible;
 }
 
 .intro-text {
@@ -36,6 +44,10 @@
 .intro-text b {
     text-align: center;
     font-size: 1.75rem;
+}
+
+.intro-text .next-line {
+    display: block;
 }
 
 .animated-text {

@@ -18,4 +18,11 @@
     scroll-behavior: smooth;
     font-size: 18px;
     font-weight: bold;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
 }

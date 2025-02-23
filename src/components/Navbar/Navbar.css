@@ -6,12 +6,7 @@
     right: 0;
     font-weight: bold;
     transition: color 0.5s ease-in-out;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-    font-weight: bold;
+    width: 100%;
 }
 
 .navbar-wrapper.dark {
@@ -76,6 +71,11 @@ a {
     height: 30px;
     margin-left: 5px;
     background-color: transparent;
+    border: 2px solid;
+}
+
+.theme-btn:focus {
+    outline: none;
 }
 
 .dark .theme-btn {

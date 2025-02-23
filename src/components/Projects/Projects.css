@@ -1,4 +1,5 @@
 .projects-container {
+    width: 100vw;
     transition: background-color 0.5s ease-in-out;
 }
 
