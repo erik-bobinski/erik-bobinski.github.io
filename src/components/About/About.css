@@ -37,6 +37,35 @@ p {
 
 .skills-title {
     margin-top: 10%;
+}
 
+.skills-container {
+    width: 80%;
+    text-align: start;
+}
 
+h3 {
+    font-size: 1.5rem;
+}
+
+.languages-container {
+    display: flex;
+    gap: 4vw;
+    margin-bottom: 5vh;
+}
+
+.languages-container img {
+    height: 7vh;
+    width: auto;
+}
+
+.tech-container {
+    display: flex;
+    gap: 4vw;
+    margin-bottom: 5vh;
+}
+
+.tech-container img {
+    height: 7vh;
+    width: auto;
 }
