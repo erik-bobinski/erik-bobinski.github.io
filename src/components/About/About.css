@@ -1,20 +1,17 @@
-.about-container.dark {
+.about-container {
     background-color: var(--bg-dark-mode);
     color: var(--text-dark-mode);
-}
-
-.about-container.light {
-    background-color: var(--bg-light-mode);
-    color: var(--text-light-mode);
-}
-
-.about-container {
-    transition: background-color 0.5s ease-in-out;
+    transition: background-color 0.3s ease-in-out;
     width: 100vw;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+}
+
+.about-container.light {
+    background-color: var(--bg-light-mode);
+    color: var(--text-light-mode);
 }
 
 h2 {
@@ -27,7 +24,7 @@ p {
 
 }
 
-.about-container a {
+.about-container .stevens-link {
     color: maroon;
 }
 
@@ -52,20 +49,37 @@ h3 {
     display: flex;
     gap: 4vw;
     margin-bottom: 5vh;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
 }
 
-.languages-container img {
-    height: 7vh;
-    width: auto;
+.languages-container .logo {
+    height: auto;
+    width: 50px;
+    padding: .5rem;
 }
 
 .tech-container {
     display: flex;
     gap: 4vw;
     margin-bottom: 5vh;
+    justify-content: center;
+    align-items: center;
 }
 
-.tech-container img {
-    height: 7vh;
-    width: auto;
+.tech-container .logo {
+    height: auto;
+    width: 50px;
+    padding: 0.5rem;
+}
+
+.logo:hover {
+    filter: drop-shadow(0 0 0.5rem rgba(255, 255, 255, 0.8));
+    transition: all 0.2s ease-in-out;
+}
+
+.logo.light:hover {
+    filter: drop-shadow(0 0 0.5rem rgba(0, 0, 0, 0.8));
+    transition: all 0.2s ease-in-out;
 }

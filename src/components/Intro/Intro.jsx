@@ -49,11 +49,13 @@ export default function Intro() {
     }, [text, isDeleting, loopNum]);
 
     return (
-        <div className={`intro-container ${isDarkMode ? 'dark-bg' : 'light-bg'}`}>
+        <div className={`intro-container ${isDarkMode ? '' : 'light-mode'}`}>
+            <div className="background dark-bg"></div>
+            <div className="background light-bg"></div>
             <Navbar />
 
             <div className="intro-content">
-                <div className={`intro-text ${isDarkMode ? 'dark' : 'light'}`}>
+                <div className={`intro-text ${isDarkMode ? '' : 'light'}`}>
                     <b>Hey, It's Erik Bobinski, I'm a</b>
                     <span className="animated-text">{text}{showCursor ? '|' : ''}</span>
                 </div>

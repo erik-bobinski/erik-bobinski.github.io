@@ -1,29 +1,50 @@
 .intro-container {
     height: 100vh;
     width: 100vw;
-    transition: background-image 0.5s ease-in-out;
     margin: 0;
     padding: 0;
     position: relative;
 }
 
-/* bg for dark mode */
-.intro-container.dark-bg {
-    background-image:
-        linear-gradient(to bottom, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 1) 100%),
-        url(../../assets/bkg-dark.jpg);
-    color: var(--text-dark-mode);
+.background {
+    /* set stacking context alongside background */
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 0;
 }
 
-/* bg for light mode */
-.intro-container.light-bg {
-    background-image:
-        linear-gradient(to bottom, rgba(255, 255, 255, 0) 60%, rgb(255, 255, 255) 100%),
+.dark-bg {
+    background-image: 
+        linear-gradient(to bottom, rgba(21, 24, 24, 0) 60%, rgba(21, 24, 24, 1) 100%),
+        url(../../assets/bkg-dark.jpg);
+    opacity: 1;
+}
+
+.light-bg {
+    background-image: 
+        linear-gradient(to bottom, rgba(245, 245, 245, 0) 60%, rgb(245, 245, 245) 100%),
         url(../../assets/bkg-light.jpg);
-    color: var(--text-light-mode);
+    opacity: 0;
+}
+
+.light-mode .dark-bg {
+    opacity: 0;
+}
+
+.light-mode .light-bg {
+    opacity: 1;
 }
 
 .intro-content {
+    /* set stacking context alongside background */
+    position: relative;
+    z-index: 1;
+
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -32,7 +53,7 @@
     margin: 0;
     padding: 4rem 0 0 0;
 
-    /* allow drop-shadow to go seep over its container */
+    /* allow drop-shadow to seep over its container */
     overflow: visible;
 }
 
@@ -44,10 +65,11 @@
 .intro-text b {
     text-align: center;
     font-size: 1.75rem;
+    color: var(--text-dark-mode);
 }
 
-.intro-text .next-line {
-    display: block;
+.intro-text.light b{
+    color: var(--text-light-mode);
 }
 
 .animated-text {
@@ -65,11 +87,10 @@
     border-radius: 50%;
 }
 
-/* change img bg color based on theme */
-.intro-container.dark-bg .erik-img {
+/* change img drop-shadow color based on theme */
+.erik-img {
     filter: drop-shadow(0 0 2rem white);
 }
-
-.intro-container.light-bg .erik-img {
+.intro-container.light-mode .erik-img {
     filter: drop-shadow(0 0 2rem black);
 }

@@ -1,11 +1,11 @@
 :root {
     --violet-color: #646cffaa;
 
-    --bg-dark-mode: black;
-    --text-dark-mode: white;
+    --bg-dark-mode: #151818;
+    --text-dark-mode: #f5f5f5;
 
-    --bg-light-mode: white;
-    --text-light-mode: black;
+    --bg-light-mode: #f5f5f5;
+    --text-light-mode: #232b2b;
 
     --black-soft: #232b2b;
     --white-soft: #f5f5f5;
