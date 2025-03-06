@@ -85,12 +85,9 @@
     width: 200px;
     height: auto;
     border-radius: 50%;
-}
-
-/* change img drop-shadow color based on theme */
-.erik-img {
     filter: drop-shadow(0 0 2rem white);
 }
+
 .intro-container.light-mode .erik-img {
     filter: drop-shadow(0 0 2rem black);
 }

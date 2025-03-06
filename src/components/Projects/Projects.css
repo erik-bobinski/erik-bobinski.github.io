@@ -1,6 +1,13 @@
 .projects-container {
     width: 100vw;
     transition: background-color 0.3s ease-in-out;
+    background-color: var(--bg-dark-mode);
+    color: var(--text-dark-mode);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
 .projects-container.light {
@@ -8,7 +15,6 @@
     color: var(--text-light-mode);
 }
 
-.projects-container.dark {
-    background-color: var(--bg-dark-mode);
-    color: var(--text-dark-mode);
+h2 {
+    margin-top: 10vh;
 }
