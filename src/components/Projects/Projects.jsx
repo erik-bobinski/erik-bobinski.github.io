@@ -9,13 +9,13 @@ export default function Projects() {
     // one project can be open at a time
     const [open, setOpen] = useState('');
     const toggleDropdown = () => {
-        setIsOpen(!isOpen);
+        setOpen(!open);
     };
 
     return (
         <section className={`projects-container ${isDarkMode ? '' : 'light'}`}>
             <h2>What I've Done (Projects section)</h2>
-            <ProjectsList isOpen={open} setOpen={setOpen} />
+            <ProjectsList className="projects-list" open={open} setOpen={setOpen} />
         </section>
     )
 }

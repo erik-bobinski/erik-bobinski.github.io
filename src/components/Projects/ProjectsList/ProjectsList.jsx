@@ -13,12 +13,23 @@ export default function ProjectsList({ open, setOpen }) {
                 "angular": "../../assets/icons/angular.svg",
                 "typescript": "../../assets/icons/typescript.svg"
             }
+        },
+        {
+            id: 2,
+            title: "Project2",
+            description: "A really long Description for Project2, i want to see how it deals with this",
+            icons: {
+                "github": "../../assets/icons/github.svg",
+                "angular": "../../assets/icons/angular.svg",
+                "typescript": "../../assets/icons/typescript.svg"
+            }
         }
     ]
 
     return (
-        <section className='projectslist-container'>
+        <section className='projects-list'>
             <ProjectDropdown project={projects[0]} open={open} setOpen={setOpen} />
+            <ProjectDropdown project={projects[1]} open={open} setOpen={setOpen} />
         </section>
     )
 }
