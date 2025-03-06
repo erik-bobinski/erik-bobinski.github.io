@@ -60,7 +60,7 @@ export default function Intro() {
                     <span className="animated-text">{text}{showCursor ? '|' : ''}</span>
                 </div>
 
-                <img className="erik-img" src="src/assets/erik.jpg" />
+                <img className="erik-img" src="src/assets/images/erik.jpg" />
             </div>
         </div>
     );

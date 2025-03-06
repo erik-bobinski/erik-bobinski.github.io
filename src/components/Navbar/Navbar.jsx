@@ -30,7 +30,7 @@ export default function Navbar() {
                 </ul>
 
                 <div className="theme-btn-wrapper">
-                    <img className="theme-icon" src={`src/assets/icon-${isDarkMode ? 'dark' : 'light'}.png`}></img>
+                    <img className="theme-icon" src={`src/assets/icons/icon-${isDarkMode ? 'dark' : 'light'}.png`}></img>
 
                     <button className={`theme-btn ${toggled ? 'toggled' : ''}`} onClick={handleClick}>
                         <div className="thumb"></div>

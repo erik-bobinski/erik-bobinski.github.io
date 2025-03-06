@@ -1,6 +1,25 @@
 import React from 'react';
 import './About.css';
 import { useTheme } from '../../App';
+import typescriptIcon from "../../assets/icons/typescript.svg";
+import javascriptIcon from "../../assets/icons/javascript.svg";
+import goIcon from "../../assets/icons/go.png";
+import pythonIcon from "../../assets/icons/python.svg";
+import sqlIcon from "../../assets/icons/sql.png";
+import cIcon from "../../assets/icons/C.svg";
+import rustIcon from "../../assets/icons/rust.svg";
+import javaIcon from "../../assets/icons/java.svg";
+import htmlIcon from "../../assets/icons/html.svg";
+import cssIcon from "../../assets/icons/css.svg";
+import reactIcon from "../../assets/icons/react.svg";
+import angularIcon from "../../assets/icons/angular.svg";
+import tailwindIcon from "../../assets/icons/tailwindcss.svg";
+import nodejsIcon from "../../assets/icons/nodejs.svg";
+import postgresIcon from "../../assets/icons/postgres.svg";
+import dockerIcon from "../../assets/icons/docker.webp";
+import springIcon from "../../assets/icons/spring.svg";
+import mongodbIcon from "../../assets/icons/mongodb.svg";
+import postmanIcon from "../../assets/icons/postman.svg";
 
 export default function About() {
     const { isDarkMode } = useTheme();
@@ -14,27 +33,28 @@ export default function About() {
             <div className="skills-container">
                 <h3>Programming Languages</h3>
                 <div className="languages-container">
-                    <img className={`typescript logo ${isDarkMode ? '' : 'light'}`} src="src/assets/typescript.svg" title="TypeScript" />
-                    <img className={`javascript logo ${isDarkMode ? '' : 'light'}`} src="src/assets/javascript.svg" title="JavaScript" />
-                    <img className={`go logo ${isDarkMode ? '' : 'light'}`} src="src/assets/go.png" title="Go" />
-                    <img className={`go logo ${isDarkMode ? '' : 'light'}`} src="src/assets/python.svg" title="Python" />
-                    <img className={`sql logo ${isDarkMode ? '' : 'light'}`} src="src/assets/sql.png" title="Sql" />
-                    <img className={`c logo ${isDarkMode ? '' : 'light'}`} src="src/assets/C.svg" title="C" />
-                    <img className={`rust logo ${isDarkMode ? '' : 'light'}`} src="src/assets/rust.svg" title="Rust" />
-                    <img className={`java logo ${isDarkMode ? '' : 'light'}`} src="src/assets/java.svg" title="Java" />
-                    <img className={`html logo ${isDarkMode ? '' : 'light'}`} src="src/assets/html.svg" title="HTML" />
-                    <img className={`css logo ${isDarkMode ? '' : 'light'}`} src="src/assets/css.svg" title="CSS" />
+                    <img className={`typescript logo ${isDarkMode ? '' : 'light'}`} src={typescriptIcon} title="TypeScript" />
+                    <img className={`javascript logo ${isDarkMode ? '' : 'light'}`} src={javascriptIcon} title="JavaScript" />
+                    <img className={`go logo ${isDarkMode ? '' : 'light'}`} src={goIcon} title="Go" />
+                    <img className={`python logo ${isDarkMode ? '' : 'light'}`} src={pythonIcon} title="Python" />
+                    <img className={`sql logo ${isDarkMode ? '' : 'light'}`} src={sqlIcon} title="Sql" />
+                    <img className={`c logo ${isDarkMode ? '' : 'light'}`} src={cIcon} title="C" />
+                    <img className={`rust logo ${isDarkMode ? '' : 'light'}`} src={rustIcon} title="Rust" />
+                    <img className={`java logo ${isDarkMode ? '' : 'light'}`} src={javaIcon} title="Java" />
+                    <img className={`html logo ${isDarkMode ? '' : 'light'}`} src={htmlIcon} title="HTML" />
+                    <img className={`css logo ${isDarkMode ? '' : 'light'}`} src={cssIcon} title="CSS" />
                 </div>
                 <h3>Technologies/Frameworks</h3>
                 <div className="tech-container">
-                    <img className={`react logo ${isDarkMode ? '' : 'light'}`} src="src/assets/react.svg" title="React" />
-                    <img className={`angular logo ${isDarkMode ? '' : 'light'}`} src="src/assets/angular.svg" title="Angular" />
-                    <img className={`tailwindcss logo ${isDarkMode ? '' : 'light'}`} src="src/assets/tailwindcss.svg" title="TailwindCSS" />
-                    <img className={`nodejs logo ${isDarkMode ? '' : 'light'}`} src="src/assets/nodejs.svg" title="Node.js" />
-                    <img className={`docker logo ${isDarkMode ? '' : 'light'}`} src="src/assets/docker.webp" title="Docker" />
-                    <img className={`spring logo ${isDarkMode ? '' : 'light'}`} src="src/assets/spring.svg" title="Spring Boot" />
-                    <img className={`mongodb logo ${isDarkMode ? '' : 'light'}`} src="src/assets/mongodb.svg" title="MongoDB" />
-                    <img className={`postman logo ${isDarkMode ? '' : 'light'}`} src="src/assets/postman.svg" title="Postman" />
+                    <img className={`react logo ${isDarkMode ? '' : 'light'}`} src={reactIcon} title="React" />
+                    <img className={`angular logo ${isDarkMode ? '' : 'light'}`} src={angularIcon} title="Angular" />
+                    <img className={`tailwindcss logo ${isDarkMode ? '' : 'light'}`} src={tailwindIcon} title="TailwindCSS" />
+                    <img className={`nodejs logo ${isDarkMode ? '' : 'light'}`} src={nodejsIcon} title="Node.js" />
+                    <img className={`postgres logo ${isDarkMode ? '' : 'light'}`} src={postgresIcon} title="PostgreSQL" />
+                    <img className={`docker logo ${isDarkMode ? '' : 'light'}`} src={dockerIcon} title="Docker" />
+                    <img className={`spring logo ${isDarkMode ? '' : 'light'}`} src={springIcon} title="Spring Boot" />
+                    <img className={`mongodb logo ${isDarkMode ? '' : 'light'}`} src={mongodbIcon} title="MongoDB" />
+                    <img className={`postman logo ${isDarkMode ? '' : 'light'}`} src={postmanIcon} title="Postman" />
                 </div>
             </div>
         </section>
