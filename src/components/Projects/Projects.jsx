@@ -6,7 +6,7 @@ export default function Projects() {
     const { isDarkMode } = useTheme();
 
     return (
-        <section className={`projects-container ${isDarkMode ? 'dark' : 'light'}`}>
+        <section className={`projects-container ${isDarkMode ? '' : 'light'}`}>
             <h2>What I've Done (Projects section)</h2>
         </section>
     )
