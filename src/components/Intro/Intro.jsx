@@ -11,7 +11,7 @@ export default function Intro() {
     const [text, setText] = useState('');
     const [isDeleting, setIsDeleting] = useState(false);
     const [loopNum, setLoopNum] = useState(0);
-    const [typingSpeed, setTypingSpeed] = useState(50);
+    const [typingSpeed, setTypingSpeed] = useState(75);
     const [showCursor, setShowCursor] = useState(true);
     const words = ["Software Engineer", "Videogame Modder"];
     const deletingSpeed = 50;
@@ -29,22 +29,32 @@ export default function Intro() {
     // animated typing
     useEffect(() => {
         const handleTyping = () => {
+            // cycle thru the words
             const i = loopNum % words.length;
             const fullText = words[i];
 
+            // expand or contract the word
             setText(isDeleting ? fullText.substring(0, text.length - 1) : fullText.substring(0, text.length + 1));
 
-            setTypingSpeed(isDeleting ? deletingSpeed : 50);
+            // set appropriate delay when writing or deleting
+            setTypingSpeed(isDeleting ? deletingSpeed : 75);
 
+            // finished writing word -> swap to delete
             if (!isDeleting && text == fullText) {
                 setTimeout(() => setIsDeleting(true), pauseTime);
-            } else if (isDeleting && text === '') {
+            }
+            // finished deleting word -> swap to write
+            else if (isDeleting && text === '') {
                 setIsDeleting(false);
                 setLoopNum(loopNum + 1);
             }
         };
 
+        // write/delete a char every typingSpeed ms
         const timer = setTimeout(handleTyping, typingSpeed);
+
+        /* effect cleanup: clear timer before each new render
+        to avoid memory leaks */
         return () => clearTimeout(timer);
     }, [text, isDeleting, loopNum]);
 
