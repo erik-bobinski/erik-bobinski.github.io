@@ -11,7 +11,7 @@ export default function Intro() {
     const [text, setText] = useState('');
     const [isDeleting, setIsDeleting] = useState(false);
     const [loopNum, setLoopNum] = useState(0);
-    const [typingSpeed, setTypingSpeed] = useState(150);
+    const [typingSpeed, setTypingSpeed] = useState(50);
     const [showCursor, setShowCursor] = useState(true);
     const words = ["Software Engineer", "Videogame Modder"];
     const deletingSpeed = 50;
@@ -34,7 +34,7 @@ export default function Intro() {
 
             setText(isDeleting ? fullText.substring(0, text.length - 1) : fullText.substring(0, text.length + 1));
 
-            setTypingSpeed(isDeleting ? deletingSpeed : 150);
+            setTypingSpeed(isDeleting ? deletingSpeed : 50);
 
             if (!isDeleting && text == fullText) {
                 setTimeout(() => setIsDeleting(true), pauseTime);
