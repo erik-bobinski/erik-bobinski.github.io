@@ -17,6 +17,7 @@
 
 h2 {
     margin-top: 10vh;
+    margin-bottom: 2vh;
 }
 
 .showcase-container {
@@ -29,6 +30,7 @@ h2 {
 }
 
 .projects-list {
+    align-self: flex-start;
     display: flex;
     flex-direction: column;
     align-items: flex-start;

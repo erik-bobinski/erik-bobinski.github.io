@@ -8,6 +8,17 @@
     width: 100%;
     margin: 0;
     box-sizing: border-box;
+    transition: background-color 0.3s ease-in-out;
+    overflow: visible;
+}
+
+.project-dropdown:hover {
+    background-color: gray;
+}
+
+/* get rid of hover bkg effect when its expanded */
+.project-dropdown:has(.project-content) {
+    background-color: transparent;
 }
 
 .light .project-dropdown {
@@ -23,11 +34,47 @@
     /* gap: 5vw; */
     cursor: pointer;
     width: 100%;
-    overflow: hidden;
+    overflow: visible;
     box-sizing: border-box;
 }
 
 .project-content {
+    display: flex;
+    flex-direction: column;
     width: 100%;
-    overflow: hidden;
+    overflow: visible;
+}
+
+.icons {
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: row;
+}
+
+.icons:hover {
+    cursor: pointer;
+    overflow: visible;
+}
+
+.light icons:hover {
+    filter: drop-shadow(0 0 0.5rem rgba(0, 0, 0, 0.8));
+    transition: all 0.2s ease-in-out;
+}
+
+.icons img {
+    width: 10%;
+    height: auto;
+    padding: 2%;
+    overflow: visible;
+}
+
+.icons img:hover {
+    cursor: pointer;
+    filter: drop-shadow(0 0 0.5rem rgba(255, 255, 255, 0.8));
+    transition: all 0.2s ease-in-out;
+}
+
+.light .icons img:hover {
+    filter: drop-shadow(0 0 0.5rem rgba(0, 0, 0, 0.8));
+    transition: all 0.2s ease-in-out;
 }

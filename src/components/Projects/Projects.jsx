@@ -15,7 +15,7 @@ export default function Projects() {
 
     return (
         <section className={`projects-container ${isDarkMode ? "" : "light"}`}>
-            <h2>What I've Done (Projects section)</h2>
+            <h2>What I've Done</h2>
             <section className="showcase-container">
                 <ProjectsList
                     className="projects-list"
