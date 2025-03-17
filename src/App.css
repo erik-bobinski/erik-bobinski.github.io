@@ -19,6 +19,9 @@
     font-size: 18px;
     font-weight: bold;
     overflow-x: hidden;
+
+    /* prevents scrolling out of bounds  */
+    overscroll-behavior: none;
 }
 
 a {
