@@ -8,14 +8,19 @@ export const projects = [
     {
         id: 1,
         title: "valRandomizer",
-        description: "Description for valRandomizer",
+        description: `valRandomizer is a full-stack web project based on the video game Valorant. 
+        Use the front-end, developed in Angular and inspired by the visual design of Valorant in-game, 
+        to choose a character to play in-game that is randomly generated. You can then get a randomly 
+        generated challenged made possible by the back-end written in TypeScript with Express, 
+        which makes a call to the OpenAI API to generate the challenge associated with the respective character.`,
         icons: {
             github: "/src/assets/icons/github.svg",
             githubWhite: "src/assets/icons/githubWhite.png",
-            angular: "../../assets/icons/angular.svg",
-            typescript: "../../assets/icons/typescript.svg",
+            angular: "src/assets/icons/angular.svg",
+            typescript: "src/assets/icons/typescript.svg",
         },
         media: "https://www.youtube.com/embed/TdFNGlYvRRo?si=dDreRYjeIJjmWF58",
+        githubUrl: "https://github.com/erik-bobinski/valRandomizer",
     },
     {
         id: 2,
@@ -28,9 +33,11 @@ export const projects = [
             `,
         icons: {
             github: "src/assets/icons/github.svg",
+            githubWhite: "src/assets/icons/githubWhite.png",
             rust: "src/assets/icons/rust.svg",
         },
         media: "",
+        githubUrl: "https://github.com/erik-bobinski/ultimate-reslotter",
     },
 ];
 
