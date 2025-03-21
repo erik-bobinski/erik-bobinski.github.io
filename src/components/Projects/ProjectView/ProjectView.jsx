@@ -24,9 +24,6 @@ function ProjectView({ open }) {
                         src={project.media}
                         title={project.title}
                         frameBorder="0"
-                        allow="accelerometer; autoplay;
-                    clipboard-write; encrypted-media; gyroscope;
-                    picture-in-picture"
                         allowFullScreen
                     />
                 ) : (
@@ -37,7 +34,9 @@ function ProjectView({ open }) {
                     />
                 )
             ) : (
-                "Select a project"
+                <div className="view-placeholder">
+                    Select a project to see a demo here 😉
+                </div>
             )}
         </div>
     );

@@ -28,16 +28,24 @@
     gap: 1rem;
 }
 
-.navbar a:hover {
-    color: gray;
-}
-
 .logo {
     flex: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.name {
+    position: relative;
+    z-index: 2;
+}
+
+.name:hover {
+    cursor: auto;
+    color: gray;
+    cursor: pointer;
 }
 
 .nav-links {
-    cursor: pointer;
     flex: 2;
     display: flex;
     list-style: none;
@@ -48,6 +56,10 @@
 
 .nav-links li {
     margin-left: 2rem;
+}
+
+.nav-links a:hover {
+    color: gray;
 }
 
 .theme-icon {
@@ -104,8 +116,6 @@
 .light .thumb {
     background-color: black;
 }
-
-
 
 .theme-btn.toggled .thumb {
     left: calc(50px - 25px);

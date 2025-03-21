@@ -1,14 +1,14 @@
-import React, { useState, useEffect } from 'react';
-import './Intro.css';
-import Navbar from '../Navbar/Navbar';
-import { useTheme } from '../../App';
+import React, { useState, useEffect } from "react";
+import "./Intro.css";
+import Navbar from "../Navbar/Navbar";
+import { useTheme } from "../../App";
 
 export default function Intro() {
     // for app-wide theme
-    const { isDarkMode } = useTheme()
+    const { isDarkMode } = useTheme();
 
     // parameters for animated text
-    const [text, setText] = useState('');
+    const [text, setText] = useState("");
     const [isDeleting, setIsDeleting] = useState(false);
     const [loopNum, setLoopNum] = useState(0);
     const [typingSpeed, setTypingSpeed] = useState(75);
@@ -20,7 +20,7 @@ export default function Intro() {
     // blinking cursor
     useEffect(() => {
         const cursorInterval = setInterval(() => {
-            setShowCursor(prev => !prev);
+            setShowCursor((prev) => !prev);
         }, 500);
 
         return () => clearInterval(cursorInterval);
@@ -34,7 +34,11 @@ export default function Intro() {
             const fullText = words[i];
 
             // expand or contract the word
-            setText(isDeleting ? fullText.substring(0, text.length - 1) : fullText.substring(0, text.length + 1));
+            setText(
+                isDeleting
+                    ? fullText.substring(0, text.length - 1)
+                    : fullText.substring(0, text.length + 1)
+            );
 
             // set appropriate delay when writing or deleting
             setTypingSpeed(isDeleting ? deletingSpeed : 75);
@@ -44,7 +48,7 @@ export default function Intro() {
                 setTimeout(() => setIsDeleting(true), pauseTime);
             }
             // finished deleting word -> swap to write
-            else if (isDeleting && text === '') {
+            else if (isDeleting && text === "") {
                 setIsDeleting(false);
                 setLoopNum(loopNum + 1);
             }
@@ -59,18 +63,55 @@ export default function Intro() {
     }, [text, isDeleting, loopNum]);
 
     return (
-        <div className={`intro-container ${isDarkMode ? '' : 'light-mode'}`}>
+        <div className={`intro-container ${isDarkMode ? "" : "light-mode"}`}>
             <div className="background dark-bg"></div>
             <div className="background light-bg"></div>
             <Navbar />
 
             <div className="intro-content">
-                <div className={`intro-text ${isDarkMode ? '' : 'light'}`}>
+                <div className={`intro-text ${isDarkMode ? "" : "light"}`}>
                     <b>Hey, It's Erik Bobinski, I'm a</b>
-                    <span className="animated-text">{text}{showCursor ? '|' : ''}</span>
+                    <span className="animated-text">
+                        {text}
+                        {showCursor ? "|" : ""}
+                    </span>
                 </div>
 
                 <img className="erik-img" src="src/assets/images/erik.jpg" />
+            </div>
+
+            <div className="social-links">
+                <a
+                    href="https://github.com/erik-bobinski"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <img
+                        src={`src/assets/icons/${
+                            isDarkMode ? "githubWhite.png" : "github.svg"
+                        }`}
+                        alt="GitHub"
+                    />
+                </a>
+                <a
+                    href="https://linkedin.com/in/erik-bobinski"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <img src="src/assets/icons/linkedin.svg" alt="LinkedIn" />
+                </a>
+                <a
+                    href="https://x.com/erikbobinski"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <img
+                        src={`src/assets/icons/${
+                            isDarkMode ? "xWhite.png" : "x.svg"
+                        }`}
+                        alt="Twitter/X"
+                    />
+                </a>
             </div>
         </div>
     );

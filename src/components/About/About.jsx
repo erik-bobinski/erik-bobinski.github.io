@@ -24,7 +24,10 @@ export default function About() {
     const { isDarkMode } = useTheme();
 
     return (
-        <section className={`about-container ${isDarkMode ? "" : "light"}`}>
+        <section
+            id="about"
+            className={`about-container ${isDarkMode ? "" : "light"}`}
+        >
             <h2>What I do</h2>
             <p>
                 I'm a Computer Engineer graduate from{" "}
@@ -44,7 +47,9 @@ export default function About() {
                 Feel free to take a look at what I know and what I've done.
             </p>
 
-            <h2 className="skills-title">What I Know</h2>
+            <h2 id="skills" className="skills-title">
+                What I Know
+            </h2>
             <div className="skills-container">
                 <h3>Programming Languages</h3>
                 <div className="languages-container">

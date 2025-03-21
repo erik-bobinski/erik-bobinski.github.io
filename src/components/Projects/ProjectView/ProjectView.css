@@ -9,8 +9,18 @@
     height: 50vh;
     margin: 0;
     box-sizing: border-box;
+    position: relative;
 }
 
 .light .project-view {
     border: 2px solid black;
+}
+
+.view-placeholder {
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
 }

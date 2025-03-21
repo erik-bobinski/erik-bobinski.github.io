@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
-import './Navbar.css';
-import { useTheme } from '../../App'
+import React, { useState, useEffect } from "react";
+import "./Navbar.css";
+import { useTheme } from "../../App";
 
 export default function Navbar() {
     // for app-wide theme
@@ -16,32 +16,58 @@ export default function Navbar() {
 
         // toggle theme for whole app
         toggleTheme();
-    }
+    };
 
     return (
-        <nav className={`navbar-wrapper ${isDarkMode ? 'dark' : 'light'}`}>
+        <nav className={`navbar-wrapper ${isDarkMode ? "dark" : "light"}`}>
             <div className="navbar">
-                <a className="logo" href="#">&lt;Erik Bobinski /&gt;</a>
+                <div className="logo">
+                    <a href="#" className="name">
+                        &lt;Erik Bobinski /&gt;
+                    </a>
+                </div>
 
                 <ul className="nav-links">
-                    <li><a>About</a></li>
-                    <li><a>Skills</a></li>
-                    <li><a>Projects</a></li>
+                    <li>
+                        <a className="about" href="#about">
+                            About
+                        </a>
+                    </li>
+                    <li>
+                        <a className="skills" href="#skills">
+                            Skills
+                        </a>
+                    </li>
+                    <li>
+                        <a className="projects" href="#projects">
+                            Projects
+                        </a>
+                    </li>
                 </ul>
 
                 <div className="theme-btn-wrapper">
-                    <img className="theme-icon" src={`src/assets/icons/icon-${isDarkMode ? 'dark' : 'light'}.png`}></img>
+                    <img
+                        className="theme-icon"
+                        src={`src/assets/icons/icon-${
+                            isDarkMode ? "dark" : "light"
+                        }.png`}
+                    ></img>
 
-                    <button className={`theme-btn ${toggled ? 'toggled' : ''}`} onClick={handleClick}>
+                    <button
+                        className={`theme-btn ${toggled ? "toggled" : ""}`}
+                        onClick={handleClick}
+                    >
                         <div className="thumb"></div>
                     </button>
                 </div>
 
-                <a href="https://drive.google.com/file/d/1wu1B5orfid_TDc-uvuURZer4EDqXY6lS/view?usp=sharing"
-                    target="_blank" rel="noopener noreferrer">
+                <a
+                    href="https://drive.google.com/file/d/1wu1B5orfid_TDc-uvuURZer4EDqXY6lS/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     <button className="resume-btn">View Resume</button>
                 </a>
-
             </div>
         </nav>
     );
