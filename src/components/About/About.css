@@ -83,3 +83,61 @@ h3 {
     filter: drop-shadow(0 0 0.5rem rgba(0, 0, 0, 0.8));
     transition: all 0.2s ease-in-out;
 }
+
+@media screen and (max-width: 768px) {
+    h2 {
+        font-size: 2rem;
+    }
+
+    .skills-container {
+        width: 90%;
+        overflow: visible;
+    }
+
+    .languages-container,
+    .tech-container {
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 1rem;
+        overflow: visible;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .languages-container .logo,
+    .tech-container .logo {
+        width: 40px;
+        min-width: 40px;
+        flex-shrink: 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.25rem;
+    }
+
+    p {
+        margin: 1rem 5%;
+        font-size: 0.9rem;
+    }
+
+    .skills-container {
+        width: 100%;
+    }
+
+    .languages-container,
+    .tech-container {
+        gap: 1.5rem;
+        padding: 0.5rem;
+    }
+
+    .languages-container .logo,
+    .tech-container .logo {
+        width: 35px;
+    }
+}
