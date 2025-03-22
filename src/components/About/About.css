@@ -21,7 +21,6 @@ h2 {
 p {
     font-weight: 400;
     margin: 1rem 10%;
-
 }
 
 .about-container .stevens-link {
@@ -37,43 +36,42 @@ p {
 }
 
 .skills-container {
-    width: 80%;
+    width: 95%;
     text-align: start;
 }
 
 h3 {
     font-size: 1.5rem;
+    text-align: center;
+    margin: 1rem;
 }
 
 .languages-container {
     display: flex;
+    flex-direction: row;
     gap: 4vw;
     margin-bottom: 5vh;
     justify-content: center;
     align-items: center;
-    padding: 1rem;
+    /* padding: 1rem; */
     overflow: visible;
 }
 
-.languages-container .logo {
+.languages-container .logo,
+.tech-container .logo {
     height: auto;
     width: 50px;
-    padding: .5rem;
+    object-fit: contain;
 }
 
 .tech-container {
     display: flex;
+    flex-direction: row;
     gap: 4vw;
     margin-bottom: 5vh;
     justify-content: center;
     align-items: center;
     overflow: visible;
-}
-
-.tech-container .logo {
-    height: auto;
-    width: 50px;
-    padding: 0.5rem;
 }
 
 .logo:hover {
