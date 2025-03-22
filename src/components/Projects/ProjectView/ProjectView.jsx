@@ -14,11 +14,12 @@ function ProjectView({ open }) {
     const isYoutubeUrl = (url) => url.includes("youtube.com/embed");
 
     return (
-        // show an youtube video embed, or an image for the project
         <div className="project-view">
             {project ? (
+                // display respective project media
                 isYoutubeUrl(project.media) ? (
                     <iframe
+                        className="project-media"
                         width="100%"
                         height="100%"
                         src={project.media}
@@ -28,12 +29,13 @@ function ProjectView({ open }) {
                     />
                 ) : (
                     <img
+                        className="project-media"
                         src={project.media}
                         alt={project.title}
-                        className="project-image"
                     />
                 )
             ) : (
+                // no project media playing - placeholder frame
                 <div className="view-placeholder">
                     Select a project to see a demo here 😉
                 </div>

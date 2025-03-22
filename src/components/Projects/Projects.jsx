@@ -11,7 +11,7 @@ export const projects = [
         description: `valRandomizer is a full-stack web project based on the video game Valorant. 
         Use the front-end, developed in Angular and inspired by the visual design of Valorant in-game, 
         to choose a character to play in-game that is randomly generated. You can then get a randomly 
-        generated challenged made possible by the back-end written in TypeScript with Express, 
+        generated challenge made possible by the back-end written in TypeScript with Express, 
         which makes a call to the OpenAI API to generate the challenge associated with the respective character.`,
         icons: {
             github: "/src/assets/icons/github.svg",
@@ -38,6 +38,62 @@ export const projects = [
         },
         media: "",
         githubUrl: "https://github.com/erik-bobinski/ultimate-reslotter",
+    },
+    {
+        id: 3,
+        title: "Gif Skeletonizer",
+        description: `
+            Image Skeletonization is the process of reducing binary object's in an image to 1-pixel width.
+            This is useful for understanding the topology of images or analzying its features. I collaborated with
+            a team to apply this concept to a gif — a series of images to create a looping video. We achieved this
+            by deconstructing an input input and applying a skeletonization algorithm to each frame, then reconstructing
+            the gif. The Tkinter library was used to create a UI and grant access to the user's file dialog to choose
+            their input gif.
+            `,
+        icons: {
+            github: "src/assets/icons/github.svg",
+            githubWhite: "src/assets/icons/githubWhite.png",
+            python: "src/assets/icons/python.svg",
+        },
+        media: "src/assets/images/skelegif.gif",
+        githubUrl: "https://github.com/hteele/Skele-gif",
+    },
+    {
+        id: 4,
+        title: "Lateral Leap Game",
+        description: `
+            Collaborated with a team to program a video game in VHDL(hardware description language), inspired by the 
+            original Pong game from the 1970s.Control the horizontal movement of the ball as you bounce across moving platforms
+            to survive as long as you can. Your score is tracked in seconds survived, which is displayed on the counter of your 
+            FPGA! I contributed to the project by implementing a pseudo-random coordinate generator for the platforms spawning 
+            as a concurrent process, as well as fine-tuning the speed of objects throughout the game.
+            Click the GitHub icon above to see verbose documentation of this project in the repository's ReadMe.
+            `,
+        icons: {
+            github: "src/assets/icons/github.svg",
+            githubWhite: "src/assets/icons/githubWhite.png",
+            vhdl: "src/assets/icons/vhdl.png",
+        },
+        media: "src/assets/images/lateralleap.gif",
+        githubUrl: "https://github.com/erik-bobinski/CPE487_finalProject",
+    },
+    {
+        id: 5,
+        title: "Airport Queueing System",
+        description: `
+            Collaborated with a team to design and optimize the performance of an airport queue system, then presented our findings.
+            The system was designed in OMNeT++, a C++ IDE designed for modeling and simulations systems. I contributed by 
+            designing and implementing the check-in portion of the model, and leading the presentation of the model's output
+            and validation with some statistical analysis.
+            `,
+        icons: {
+            github: "src/assets/icons/github.svg",
+            githubWhite: "src/assets/icons/githubWhite.png",
+            C: "src/assets/icons/C.svg",
+        },
+        media: "src/assets/images/airportqueueingsystem.png",
+        githubUrl:
+            "https://github.com/Aoli03/CPE345-Modeling-And-Simulation-Project",
     },
 ];
 
