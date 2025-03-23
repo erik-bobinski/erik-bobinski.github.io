@@ -1,11 +1,10 @@
-import React, { createContext, useContext, useState } from 'react';
-import './App.css';
-import { About, Intro, Projects } from './components/index'
+import { createContext, useContext, useState } from "react";
+import "./App.css";
+import { About, Intro, Projects } from "./components/index";
 
 export const ThemeContext = createContext();
 
 export const useTheme = () => useContext(ThemeContext);
-
 
 export default function App() {
     const [isDarkMode, setIsDarkMode] = useState(true);
@@ -17,6 +16,6 @@ export default function App() {
             <Intro />
             <About />
             <Projects />
-        </ThemeContext.Provider >
+        </ThemeContext.Provider>
     );
 }

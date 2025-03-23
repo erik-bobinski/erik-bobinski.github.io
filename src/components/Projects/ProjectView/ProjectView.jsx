@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "./ProjectView.css";
 import { projects } from "../Projects";
 

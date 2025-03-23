@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import "./Projects.css";
 import { useTheme } from "../../App";
 import ProjectsList from "./ProjectsList/ProjectsList";
@@ -102,9 +102,6 @@ export default function Projects() {
 
     // one project can be open at a time
     const [open, setOpen] = useState("");
-    const toggleDropdown = () => {
-        setOpen(!open);
-    };
 
     return (
         <section className={`projects-container ${isDarkMode ? "" : "light"}`}>

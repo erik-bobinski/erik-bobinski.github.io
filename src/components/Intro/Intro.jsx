@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import "./Intro.css";
 import Navbar from "../Navbar/Navbar";
 import { useTheme } from "../../App";

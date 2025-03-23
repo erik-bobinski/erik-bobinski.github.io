@@ -1,4 +1,3 @@
-import React from "react";
 import "./About.css";
 import { useTheme } from "../../App";
 import typescriptIcon from "/icons/typescript.svg";
