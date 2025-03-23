@@ -13,8 +13,8 @@ export default function ProjectDropdown({ project, open, setOpen }) {
     return (
         <div className="project-dropdown">
             <div className="project-header" onClick={toggleDropdown}>
-                <h3>{project.title}</h3>
-                <span>{open === project.id ? "▼" : "▲"}</span>
+                <h3 className="project-title">{project.title}</h3>
+                <span className="arrow">{open === project.id ? "▼" : "▲"}</span>
             </div>
             {open === project.id && (
                 <div className="project-content">

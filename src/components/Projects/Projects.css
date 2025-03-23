@@ -24,14 +24,82 @@ h2 {
     width: 100%;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    /* align-items: center; */
+    justify-content: center;
+    gap: 2rem;
     max-width: 95%;
+    margin: 0 auto;
 }
 
 .projects-list {
-    align-self: flex-start;
+    flex: 1;
+    max-width: 400px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+}
+
+.project-view {
+    flex: 1;
+    max-width: 600px;
+}
+
+@media screen and (max-width: 1200px) {
+    .showcase-container {
+        max-width: 98%;
+        gap: 1.5rem;
+    }
+
+    .projects-list button {
+        font-size: 1rem;
+        padding: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 1060px) {
+    .showcase-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .projects-list,
+    .project-view {
+        width: 90%;
+        max-width: 600px;
+    }
+
+    .projects-list button {
+        width: 100%;
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .showcase-container {
+        padding: 0 0.5rem;
+    }
+
+    .projects-list,
+    .project-view {
+        width: 95%;
+    }
+
+    .projects-list button {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+}
+
+.projects-list button {
+    font-size: 1.1rem;
+    padding: 1rem;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }

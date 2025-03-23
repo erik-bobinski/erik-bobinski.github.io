@@ -38,6 +38,10 @@
     box-sizing: border-box;
 }
 
+h3 {
+    margin: 0;
+}
+
 .project-content {
     display: flex;
     flex-direction: column;
@@ -83,4 +87,25 @@
 .light .icons img:hover {
     filter: drop-shadow(0 0 0.5rem rgba(0, 0, 0, 0.8));
     transition: all 0.2s ease-in-out;
+}
+
+@media screen and (max-width: 1060px) {
+    .project-header .arrow {
+        padding-right: 5%;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    h3 {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    h3 {
+        font-size: 14px;
+    }
+    .project-header {
+        overflow-wrap: break-word;
+    }
 }
