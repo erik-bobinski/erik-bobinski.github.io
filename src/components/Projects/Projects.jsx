@@ -27,7 +27,7 @@ export const projects = [
         title: "ultimate-reslotter",
         description: `
             A CLI video game modding tool written in Rust, to be used in conjunction with the custom firmware, 'Atmosphere', 
-            for the Nintendo Switch Console. The tool is designed to be performant in parsing system directories for video game 
+            for the Nintendo Switch console. The tool is designed to be performant in parsing system directories for video game 
             files, then altering them to achieve compatibility with custom firmware. See the provided GitHub repository for more 
             information on its purpose and implementation.
             `,
@@ -43,12 +43,11 @@ export const projects = [
         id: 3,
         title: "Gif Skeletonizer",
         description: `
-            Image Skeletonization is the process of reducing binary object's in an image to 1-pixel width.
+            Image Skeletonization is the process of reducing binary objects in an image to 1-pixel width.
             This is useful for understanding the topology of images or analzying its features. I collaborated with
-            a team to apply this concept to a gif — a series of images to create a looping video. We achieved this
-            by deconstructing an input input and applying a skeletonization algorithm to each frame, then reconstructing
-            the gif. The Tkinter library was used to create a UI and grant access to the user's file dialog to choose
-            their input gif.
+            a team to apply this concept to a gif. We achieved this by deconstructing an input gif and applying a 
+            skeletonization algorithm to each frame, then reconstructing the gif. The Tkinter library was used to create 
+            a UI and grant access to the user's file dialog to choose their input gif, then display the results.
             `,
         icons: {
             github: "/icons/github.svg",
@@ -63,9 +62,9 @@ export const projects = [
         title: "Lateral Leap Game",
         description: `
             Collaborated with a team to program a video game in VHDL(hardware description language), inspired by the 
-            original Pong game from the 1970s.Control the horizontal movement of the ball as you bounce across moving platforms
+            original Pong game from the 1970s. Control the horizontal movement of the ball as you bounce across moving platforms
             to survive as long as you can. Your score is tracked in seconds survived, which is displayed on the counter of your 
-            FPGA! I contributed to the project by implementing a pseudo-random coordinate generator for the platforms spawning 
+            FPGA! I contributed to the project by implementing a pseudo-random coordinate generator for the spawning platforms 
             as a concurrent process, as well as fine-tuning the speed of objects throughout the game.
             Click the GitHub icon above to see verbose documentation of this project in the repository's ReadMe.
             `,
@@ -82,7 +81,7 @@ export const projects = [
         title: "Airport Queueing System",
         description: `
             Collaborated with a team to design and optimize the performance of an airport queue system, then presented our findings.
-            The system was designed in OMNeT++, a C++ IDE designed for modeling and simulations systems. I contributed by 
+            The system was designed in OMNeT++, a C++ IDE designed for modeling and simulating systems. I contributed by 
             designing and implementing the check-in portion of the model, and leading the presentation of the model's output
             and validation with some statistical analysis.
             `,
