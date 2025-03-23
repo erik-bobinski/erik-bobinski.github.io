@@ -65,7 +65,7 @@ h2 {
     .projects-list,
     .project-view {
         width: 90%;
-        max-width: 600px;
+        max-width: 80vw;
     }
 
     .projects-list button {
