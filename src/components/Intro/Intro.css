@@ -24,7 +24,7 @@
             rgba(21, 24, 24, 0) 60%,
             rgba(21, 24, 24, 1) 100%
         ),
-        url(../../assets/images/bkg-dark.jpg);
+        url(/images/bkg-dark.jpg);
     opacity: 1;
 }
 
@@ -34,7 +34,7 @@
             rgba(245, 245, 245, 0) 60%,
             rgb(245, 245, 245) 100%
         ),
-        url(../../assets/images/bkg-light.jpg);
+        url(/images/bkg-light.jpg);
     opacity: 0;
 }
 

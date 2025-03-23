@@ -48,9 +48,7 @@ export default function Navbar() {
                 <div className="theme-btn-wrapper">
                     <img
                         className="theme-icon"
-                        src={`src/assets/icons/icon-${
-                            isDarkMode ? "dark" : "light"
-                        }.png`}
+                        src={`/icons/icon-${isDarkMode ? "dark" : "light"}.png`}
                     ></img>
 
                     <button

@@ -38,6 +38,7 @@ p {
 .skills-container {
     width: 95%;
     text-align: start;
+    overflow: visible;
 }
 
 h3 {

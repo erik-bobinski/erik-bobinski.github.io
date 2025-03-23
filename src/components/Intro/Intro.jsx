@@ -77,7 +77,7 @@ export default function Intro() {
                     </span>
                 </div>
 
-                <img className="erik-img" src="src/assets/images/erik.jpg" />
+                <img className="erik-img" src="/images/erik.jpg" />
             </div>
 
             <div className="social-links">
@@ -87,7 +87,7 @@ export default function Intro() {
                     rel="noopener noreferrer"
                 >
                     <img
-                        src={`src/assets/icons/${
+                        src={`/icons/${
                             isDarkMode ? "githubWhite.png" : "github.svg"
                         }`}
                         alt="GitHub"
@@ -98,7 +98,7 @@ export default function Intro() {
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    <img src="src/assets/icons/linkedin.svg" alt="LinkedIn" />
+                    <img src="/icons/linkedin.svg" alt="LinkedIn" />
                 </a>
                 <a
                     href="https://x.com/erikbobinski"
@@ -106,9 +106,7 @@ export default function Intro() {
                     rel="noopener noreferrer"
                 >
                     <img
-                        src={`src/assets/icons/${
-                            isDarkMode ? "xWhite.png" : "x.svg"
-                        }`}
+                        src={`/icons/${isDarkMode ? "xWhite.png" : "x.svg"}`}
                         alt="Twitter/X"
                     />
                 </a>

@@ -14,10 +14,10 @@ export const projects = [
         generated challenge made possible by the back-end written in TypeScript with Express, 
         which makes a call to the OpenAI API to generate the challenge associated with the respective character.`,
         icons: {
-            github: "/src/assets/icons/github.svg",
-            githubWhite: "src/assets/icons/githubWhite.png",
-            angular: "src/assets/icons/angular.svg",
-            typescript: "src/assets/icons/typescript.svg",
+            github: "/icons/github.svg",
+            githubWhite: "/icons/githubWhite.png",
+            angular: "/icons/angular.svg",
+            typescript: "/icons/typescript.svg",
         },
         media: "https://www.youtube.com/embed/TdFNGlYvRRo?si=dDreRYjeIJjmWF58",
         githubUrl: "https://github.com/erik-bobinski/valRandomizer",
@@ -32,11 +32,11 @@ export const projects = [
             information on its purpose and implementation.
             `,
         icons: {
-            github: "src/assets/icons/github.svg",
-            githubWhite: "src/assets/icons/githubWhite.png",
-            rust: "src/assets/icons/rust.svg",
+            github: "/icons/github.svg",
+            githubWhite: "/icons/githubWhite.png",
+            rust: "/icons/rust.svg",
         },
-        media: "src/assets/images/ultimatereslotter.gif",
+        media: "/images/ultimatereslotter.gif",
         githubUrl: "https://github.com/erik-bobinski/ultimate-reslotter",
     },
     {
@@ -51,11 +51,11 @@ export const projects = [
             their input gif.
             `,
         icons: {
-            github: "src/assets/icons/github.svg",
-            githubWhite: "src/assets/icons/githubWhite.png",
-            python: "src/assets/icons/python.svg",
+            github: "/icons/github.svg",
+            githubWhite: "/icons/githubWhite.png",
+            python: "/icons/python.svg",
         },
-        media: "src/assets/images/skelegif.gif",
+        media: "/images/skelegif.gif",
         githubUrl: "https://github.com/hteele/Skele-gif",
     },
     {
@@ -70,11 +70,11 @@ export const projects = [
             Click the GitHub icon above to see verbose documentation of this project in the repository's ReadMe.
             `,
         icons: {
-            github: "src/assets/icons/github.svg",
-            githubWhite: "src/assets/icons/githubWhite.png",
-            vhdl: "src/assets/icons/vhdl.png",
+            github: "/icons/github.svg",
+            githubWhite: "/icons/githubWhite.png",
+            vhdl: "/icons/vhdl.png",
         },
-        media: "src/assets/images/lateralleap.gif",
+        media: "/images/lateralleap.gif",
         githubUrl: "https://github.com/erik-bobinski/CPE487_finalProject",
     },
     {
@@ -87,11 +87,11 @@ export const projects = [
             and validation with some statistical analysis.
             `,
         icons: {
-            github: "src/assets/icons/github.svg",
-            githubWhite: "src/assets/icons/githubWhite.png",
-            C: "src/assets/icons/C.svg",
+            github: "/icons/github.svg",
+            githubWhite: "/icons/githubWhite.png",
+            C: "/icons/C.svg",
         },
-        media: "src/assets/images/airportqueueingsystem.png",
+        media: "/images/airportqueueingsystem.png",
         githubUrl:
             "https://github.com/Aoli03/CPE345-Modeling-And-Simulation-Project",
     },
