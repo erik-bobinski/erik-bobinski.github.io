@@ -36,7 +36,7 @@ export const projects = [
             githubWhite: "src/assets/icons/githubWhite.png",
             rust: "src/assets/icons/rust.svg",
         },
-        media: "",
+        media: "src/assets/images/ultimatereslotter.gif",
         githubUrl: "https://github.com/erik-bobinski/ultimate-reslotter",
     },
     {

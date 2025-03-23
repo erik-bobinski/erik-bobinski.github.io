@@ -42,11 +42,10 @@
 }
 
 .project-view iframe.project-media {
-    /* 16:9 aspect ratio */
-    width: 60vw;
-    height: 33.75vw;
-
-    /* 16:9 aspect ratio */
-    min-width: 30vw;
-    min-height: 16.875vw;
+    width: 100%;
+    aspect-ratio: 16/9;
+    min-width: unset;
+    min-height: unset;
+    max-width: 90vw; /* match max width of images */
+    height: auto; /* let aspect ratio determine height */
 }
