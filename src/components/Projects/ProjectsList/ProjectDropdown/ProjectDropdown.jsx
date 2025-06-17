@@ -21,22 +21,21 @@ export default function ProjectDropdown({ project, open, setOpen }) {
           <div className="icons">
             {/* render icons with link last */}
             {Object.entries(project.icons).map(([key, value]) => {
-              if (key !== "github" && key !== "githubWhite" && key !== "link" && key !== "linkWhite") {
+              if (
+                key !== "github" &&
+                key !== "githubWhite" &&
+                key !== "link" &&
+                key !== "linkWhite"
+              ) {
                 return <img key={key} src={value} title={key} alt={key} />;
               }
               return null;
             })}
             {project.icons.link && (
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a href={project.link} target="_blank" rel="noopener noreferrer">
                 <img
                   src={
-                    isDarkMode
-                      ? project.icons.linkWhite
-                      : project.icons.link
+                    isDarkMode ? project.icons.linkWhite : project.icons.link
                   }
                   alt="Project Link"
                 />
