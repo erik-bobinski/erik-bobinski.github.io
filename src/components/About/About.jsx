@@ -10,6 +10,7 @@ import rustIcon from "/icons/rust.svg";
 import javaIcon from "/icons/java.svg";
 import htmlIcon from "/icons/html.svg";
 import cssIcon from "/icons/css.svg";
+import nextjsIcon from "/icons/nextjs.svg"
 import reactIcon from "/icons/react.svg";
 import angularIcon from "/icons/angular.svg";
 import tailwindIcon from "/icons/tailwindcss.svg";
@@ -30,20 +31,16 @@ export default function About() {
             <h2>What I do</h2>
             <p>
                 I'm a Computer Engineer graduate from{" "}
-                <a
-                    className="stevens-link"
-                    href="https://stevens.edu"
-                    target="_blank"
-                >
+                <a className="stevens-link" href="https://stevens.edu" target="_blank">
                     Stevens Institute of Technology
                 </a>{" "}
-                c/o 2025. My primary area of interest is Software Engineering. I
-                work on web developement and systems-level projects. On the
-                side, I have a passion for modding video games in any way I can:
-                Using open source tools to boot custom firmware onto gaming
-                consoles, modifying game assets, even developing my own open
-                source tools to streamline these processes, are all up my alley.
-                Feel free to take a look at what I know and what I've done.
+                c/o 2025. My primary area of interest is Software Engineering. I work on
+                web developement and systems-level projects. On the side, I have a
+                passion for modding video games in any way I can: Using open source
+                tools to boot custom firmware onto gaming consoles, modifying game
+                assets, even developing my own open source tools to streamline these
+                processes, are all up my alley. Feel free to take a look at what I know
+                and what I've done.
             </p>
 
             <h2 id="skills" className="skills-title">
@@ -53,16 +50,12 @@ export default function About() {
                 <h3>Programming Languages</h3>
                 <div className="languages-container">
                     <img
-                        className={`typescript logo ${
-                            isDarkMode ? "" : "light"
-                        }`}
+                        className={`typescript logo ${isDarkMode ? "" : "light"}`}
                         src={typescriptIcon}
                         title="TypeScript"
                     />
                     <img
-                        className={`javascript logo ${
-                            isDarkMode ? "" : "light"
-                        }`}
+                        className={`javascript logo ${isDarkMode ? "" : "light"}`}
                         src={javascriptIcon}
                         title="JavaScript"
                     />
@@ -111,6 +104,11 @@ export default function About() {
                 <div className="tech-container">
                     <img
                         className={`react logo ${isDarkMode ? "" : "light"}`}
+                        src={nextjsIcon}
+                        title="React"
+                    />
+                    <img
+                        className={`react logo ${isDarkMode ? "" : "light"}`}
                         src={reactIcon}
                         title="React"
                     />
@@ -120,9 +118,7 @@ export default function About() {
                         title="Angular"
                     />
                     <img
-                        className={`tailwindcss logo ${
-                            isDarkMode ? "" : "light"
-                        }`}
+                        className={`tailwindcss logo ${isDarkMode ? "" : "light"}`}
                         src={tailwindIcon}
                         title="TailwindCSS"
                     />
