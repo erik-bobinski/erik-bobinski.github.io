@@ -1,6 +1,5 @@
-import { useState } from "react";
 import "./ProjectView.css";
-import { projects } from "../Projects";
+import { projects } from "../projects";
 
 function ProjectView({ open }) {
   // check which project is selected

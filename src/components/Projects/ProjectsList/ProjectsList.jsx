@@ -1,7 +1,6 @@
-import { useState } from "react";
 import "./ProjectsList.css";
 import ProjectDropdown from "./ProjectDropdown/ProjectDropdown";
-import { projects } from "../Projects";
+import { projects } from "../projects";
 
 export default function ProjectsList({ open, setOpen }) {
   return (
