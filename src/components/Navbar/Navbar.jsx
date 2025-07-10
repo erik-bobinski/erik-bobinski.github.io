@@ -21,30 +21,6 @@ export default function Navbar() {
   return (
     <nav className={`navbar-wrapper ${isDarkMode ? "dark" : "light"}`}>
       <div className="navbar">
-        <div className="logo">
-          <a href="#" className="name">
-            &lt;Erik Bobinski /&gt;
-          </a>
-        </div>
-
-        <ul className="nav-links">
-          <li>
-            <a className="about" href="#about">
-              About
-            </a>
-          </li>
-          <li>
-            <a className="skills" href="#skills">
-              Skills
-            </a>
-          </li>
-          <li>
-            <a className="projects" href="#projects">
-              Projects
-            </a>
-          </li>
-        </ul>
-
         <div className="theme-btn-wrapper">
           <img
             className="theme-icon"
