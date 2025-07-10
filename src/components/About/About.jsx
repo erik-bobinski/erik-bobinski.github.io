@@ -2,22 +2,17 @@ import "./About.css";
 import { useTheme } from "../../App";
 import typescriptIcon from "/icons/typescript.svg";
 import javascriptIcon from "/icons/javascript.svg";
-import goIcon from "/icons/go.png";
 import pythonIcon from "/icons/python.svg";
 import sqlIcon from "/icons/sql.png";
-import cIcon from "/icons/C.svg";
 import rustIcon from "/icons/rust.svg";
-import javaIcon from "/icons/java.svg";
 import htmlIcon from "/icons/html.svg";
 import cssIcon from "/icons/css.svg";
 import nextjsIcon from "/icons/nextjs.svg";
 import reactIcon from "/icons/react.svg";
-import angularIcon from "/icons/angular.svg";
 import tailwindIcon from "/icons/tailwindcss.svg";
 import nodejsIcon from "/icons/nodejs.svg";
 import postgresIcon from "/icons/postgres.svg";
 import dockerIcon from "/icons/docker.webp";
-import springIcon from "/icons/spring.svg";
 import mongodbIcon from "/icons/mongodb.svg";
 
 export default function About() {
@@ -30,7 +25,7 @@ export default function About() {
     >
       <h2>What I do</h2>
       <p>
-        I'm a Computer Engineer graduate from{" "}
+        I&apos;m a Computer Engineer graduate from{" "}
         <a className="stevens-link" href="https://stevens.edu" target="_blank">
           Stevens Institute of Technology
         </a>{" "}
@@ -40,7 +35,7 @@ export default function About() {
         tools to boot custom firmware onto gaming consoles, modifying game
         assets, even developing my own open source tools to streamline these
         processes, are all up my alley. Feel free to take a look at what I know
-        and what I've done.
+        and what I&apos;ve done.
       </p>
 
       <h2 id="skills" className="skills-title">
@@ -60,11 +55,6 @@ export default function About() {
             title="JavaScript"
           />
           <img
-            className={`go logo ${isDarkMode ? "" : "light"}`}
-            src={goIcon}
-            title="Go"
-          />
-          <img
             className={`python logo ${isDarkMode ? "" : "light"}`}
             src={pythonIcon}
             title="Python"
@@ -75,19 +65,9 @@ export default function About() {
             title="Sql"
           />
           <img
-            className={`c logo ${isDarkMode ? "" : "light"}`}
-            src={cIcon}
-            title="C"
-          />
-          <img
             className={`rust logo ${isDarkMode ? "" : "light"}`}
             src={rustIcon}
             title="Rust"
-          />
-          <img
-            className={`java logo ${isDarkMode ? "" : "light"}`}
-            src={javaIcon}
-            title="Java"
           />
           <img
             className={`html logo ${isDarkMode ? "" : "light"}`}
@@ -103,19 +83,14 @@ export default function About() {
         <h3>Technologies/Frameworks</h3>
         <div className="tech-container">
           <img
-            className={`react logo ${isDarkMode ? "" : "light"}`}
+            className={`nextjs logo ${isDarkMode ? "" : "light"}`}
             src={nextjsIcon}
-            title="React"
+            title="Next.js"
           />
           <img
             className={`react logo ${isDarkMode ? "" : "light"}`}
             src={reactIcon}
             title="React"
-          />
-          <img
-            className={`angular logo ${isDarkMode ? "" : "light"}`}
-            src={angularIcon}
-            title="Angular"
           />
           <img
             className={`tailwindcss logo ${isDarkMode ? "" : "light"}`}
@@ -136,11 +111,6 @@ export default function About() {
             className={`docker logo ${isDarkMode ? "" : "light"}`}
             src={dockerIcon}
             title="Docker"
-          />
-          <img
-            className={`spring logo ${isDarkMode ? "" : "light"}`}
-            src={springIcon}
-            title="Spring Boot"
           />
           <img
             className={`mongodb logo ${isDarkMode ? "" : "light"}`}

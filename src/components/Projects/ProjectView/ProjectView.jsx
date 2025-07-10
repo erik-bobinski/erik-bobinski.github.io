@@ -1,5 +1,5 @@
 import "./ProjectView.css";
-import { projects } from "../projects";
+import { projects } from "../project-list";
 
 function ProjectView({ open }) {
   // check which project is selected

@@ -1,6 +1,6 @@
 import "./ProjectsList.css";
 import ProjectDropdown from "./ProjectDropdown/ProjectDropdown";
-import { projects } from "../projects";
+import { projects } from "../project-list";
 
 export default function ProjectsList({ open, setOpen }) {
   return (
