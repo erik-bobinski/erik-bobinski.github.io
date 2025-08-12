@@ -20,7 +20,7 @@ export const projects = [
     },
     media: "/images/leetcodle.png",
     githubUrl: "https://github.com/erik-bobinski/leetcodle",
-    link: "https://leetcodle.vercel.app"
+    link: "https://leetcodle.com"
   },
   {
     id: 2,
