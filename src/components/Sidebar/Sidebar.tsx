@@ -92,14 +92,6 @@ export default function Sidebar() {
         >
           X
         </a>
-        <a
-          href="https://drive.google.com/file/d/1wu1B5orfid_TDc-uvuURZer4EDqXY6lS/view?usp=sharing"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block bg-white text-black px-3 py-1 text-sm font-bold transition-all duration-200 w-fit hover:bg-accent hover:text-black"
-        >
-          Resume
-        </a>
       </div>
     </aside>
   );
