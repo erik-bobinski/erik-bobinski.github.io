@@ -7,7 +7,8 @@ interface PostCardProps {
 
 export default function PostCard({ post }: PostCardProps) {
   const formatDate = (dateString: string) => {
-    const date = new Date(dateString);
+    // Append T00:00:00 to parse as local time instead of UTC
+    const date = new Date(dateString + "T00:00:00");
     return date.toLocaleDateString("en-US", {
       year: "numeric",
       month: "short",
