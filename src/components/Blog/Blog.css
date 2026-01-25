@@ -1,0 +1,16 @@
+#blog {
+  margin-bottom: 3rem;
+}
+
+#blog h2 {
+  margin-bottom: 1rem;
+}
+
+.blog-placeholder {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.blog-placeholder p {
+  margin: 0;
+}

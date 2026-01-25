@@ -24,23 +24,6 @@ export const projects = [
   },
   {
     id: 2,
-    title: "valRandomizer",
-    description: `valRandomizer is a full-stack web project based on the video game Valorant. 
-        Use the front-end, developed in Angular and inspired by the visual design of Valorant in-game, 
-        to choose a character to play in-game that is randomly generated. You can then get a randomly 
-        generated challenge made possible by the back-end written in TypeScript with Express, 
-        which makes a call to the OpenAI API to generate the challenge associated with the respective character.`,
-    icons: {
-      github: "/icons/github.svg",
-      githubWhite: "/icons/githubWhite.png",
-      angular: "/icons/angular.svg",
-      typescript: "/icons/typescript.svg"
-    },
-    media: "https://www.youtube.com/embed/TdFNGlYvRRo?si=dDreRYjeIJjmWF58",
-    githubUrl: "https://github.com/erik-bobinski/valRandomizer"
-  },
-  {
-    id: 3,
     title: "ultimate-reslotter",
     description: `
             A CLI video game modding tool written in Rust, to be used in conjunction with the custom firmware, 'Atmosphere', 
@@ -57,7 +40,7 @@ export const projects = [
     githubUrl: "https://github.com/erik-bobinski/ultimate-reslotter"
   },
   {
-    id: 4,
+    id: 3,
     title: "Gif Skeletonizer",
     description: `Image Skeletonization is the process of reducing binary objects in an image to 1-pixel width.
             This is useful for understanding the topology of images or analzying its features. I collaborated with
@@ -74,7 +57,7 @@ export const projects = [
     githubUrl: "https://github.com/hteele/Skele-gif"
   },
   {
-    id: 5,
+    id: 4,
     title: "Lateral Leap Game",
     description: `
             Collaborated with a team to program a video game in VHDL(hardware description language), inspired by the 
@@ -93,7 +76,7 @@ export const projects = [
     githubUrl: "https://github.com/erik-bobinski/CPE487_finalProject"
   },
   {
-    id: 6,
+    id: 5,
     title: "Airport Queueing System",
     description: `
             Collaborated with a team to design and optimize the performance of an airport queue system, then presented our findings.

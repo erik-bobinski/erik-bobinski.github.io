@@ -1,22 +1,66 @@
-import { useState } from "react";
 import "./Projects.css";
-import { useTheme } from "../../App";
-import ProjectsList from "./ProjectsList/ProjectsList";
-import ProjectView from "./ProjectView/ProjectView";
+import { projects } from "./project-list";
 
 export default function Projects() {
-  const { isDarkMode } = useTheme();
+  return (
+    <section id="projects" className="section">
+      <h2>Projects</h2>
+      <div className="projects-grid">
+        {projects.map((project) => (
+          <ProjectCard key={project.id} project={project} />
+        ))}
+      </div>
+    </section>
+  );
+}
 
-  // one project can be open at a time
-  const [open, setOpen] = useState("");
+function ProjectCard({ project }) {
+  const isYoutubeUrl = (url) => url && url.includes("youtube.com/embed");
 
   return (
-    <section className={`projects-container ${isDarkMode ? "" : "light"}`}>
-      <h2 id="projects">What I&apos;ve Done</h2>
-      <section className="showcase-container">
-        <ProjectsList className="projects-list" open={open} setOpen={setOpen} />
-        <ProjectView className="project-view" open={open} />
-      </section>
-    </section>
+    <div className="project-card ascii-card">
+      <div className="project-card-header">
+        <h3 className="project-card-title">{project.title}</h3>
+        <div className="project-card-links">
+          {project.link && (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              [live]
+            </a>
+          )}
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              [github]
+            </a>
+          )}
+        </div>
+      </div>
+      
+      <p className="project-card-description">{project.description}</p>
+      
+      {project.media && (
+        <div className="project-card-media">
+          {isYoutubeUrl(project.media) ? (
+            <iframe
+              src={project.media}
+              title={project.title}
+              frameBorder="0"
+              allowFullScreen
+            />
+          ) : (
+            <img src={project.media} alt={project.title} />
+          )}
+        </div>
+      )}
+    </div>
   );
 }
