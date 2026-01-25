@@ -12,12 +12,10 @@ export const projects: Project[] = [
   {
     id: 1,
     title: "Leetcodle",
-    description: `Full-stack web application that serves a coding problem daily in the style 
-        Wordle. It utilizes Next.js and React for server-side rendering and server actions to 
-        optimize the flow of data. It implements a performant and customizable code editor via 
-        CodeMirror and safe Remote Code Execution via Judge0 API. The Clerk SDK implements 
-        authentication and authorization for users to optionally sign in and store their sessions.
-        Supabase/Postgres securely stores user data and crons a daily AI generated coding problem.`,
+    description: `Web app that serves a coding problem daily in spirit of Leetcode and Worlde. 
+        Built on Next.js and the Vercel AI-SDK for LLMs to generate and grade daily problems. 
+        Also uses my own janky mini code-parsing engine to format source code in many coding languages for AI workflows. 
+        The project is indefinitely 90% complete so it's not production-ready, just a toy project for learning.`,
     icons: {
       github: "/icons/github.svg",
       githubWhite: "/icons/githubWhite.png",
@@ -37,8 +35,7 @@ export const projects: Project[] = [
     title: "ultimate-reslotter",
     description: `A CLI video game modding tool written in Rust, to be used in conjunction with the custom firmware, 'Atmosphere', 
             for the Nintendo Switch console. The tool is designed to be performant in parsing system directories for video game 
-            files, then altering them to achieve compatibility with custom firmware. See the provided GitHub repository for more 
-            information on its purpose and implementation.`,
+            files, then altering them to achieve compatibility with custom firmware. See the Github repo for a deep dive.`,
     icons: {
       github: "/icons/github.svg",
       githubWhite: "/icons/githubWhite.png",
@@ -51,10 +48,9 @@ export const projects: Project[] = [
     id: 3,
     title: "Gif Skeletonizer",
     description: `Image Skeletonization is the process of reducing binary objects in an image to 1-pixel width.
-            This is useful for understanding the topology of images or analzying its features. I collaborated with
+            This is useful for understanding the topology of images or analzying its features. I worked with
             a team to apply this concept to a gif. We achieved this by deconstructing an input gif and applying a 
-            skeletonization algorithm to each frame, then reconstructing the gif. The Tkinter library was used to create 
-            a UI and grant access to the user's file dialog to choose their input gif, then display the results.`,
+            skeletonization algorithm to each frame, then reconstructing the gif. Written in python.`,
     icons: {
       github: "/icons/github.svg",
       githubWhite: "/icons/githubWhite.png",
@@ -66,12 +62,11 @@ export const projects: Project[] = [
   {
     id: 4,
     title: "Lateral Leap Game",
-    description: `Collaborated with a team to program a video game in VHDL(hardware description language), inspired by the 
+    description: `Collaborated with a team to program a video game in VHDL, inspired by the 
             original Pong game from the 1970s. Control the horizontal movement of the ball as you bounce across moving platforms
             to survive as long as you can. Your score is tracked in seconds survived, which is displayed on the counter of your 
-            FPGA! I contributed to the project by implementing a pseudo-random coordinate generator for the spawning platforms 
-            as a concurrent process, as well as fine-tuning the speed of objects throughout the game.
-            Click the GitHub icon above to see verbose documentation of this project in the repository's ReadMe.`,
+            FPGA. I implemented a pseudo-random coordinate generator for the spawning platforms as a concurrent process, 
+            as well as fine-tuning the speed of objects throughout the game.`,
     icons: {
       github: "/icons/github.svg",
       githubWhite: "/icons/githubWhite.png",
@@ -83,16 +78,15 @@ export const projects: Project[] = [
   {
     id: 5,
     title: "Airport Queueing System",
-    description: `Collaborated with a team to design and optimize the performance of an airport queue system, then presented our findings.
-            The system was designed in OMNeT++, a C++ IDE designed for modeling and simulating systems. I contributed by 
-            designing and implementing the check-in portion of the model, and leading the presentation of the model's output
-            and validation with some statistical analysis.`,
+    description: `Designed and optimized the performance of an airport queueing system.
+            The system was designed in OMNeT++, a C++ IDE designed for modeling and simulating systems.`,
     icons: {
       github: "/icons/github.svg",
       githubWhite: "/icons/githubWhite.png",
       C: "/icons/C.svg"
     },
     media: "/images/airportqueueingsystem.png",
-    githubUrl: "https://github.com/Aoli03/CPE345-Modeling-And-Simulation-Project"
+    githubUrl:
+      "https://github.com/Aoli03/CPE345-Modeling-And-Simulation-Project"
   }
 ];
