@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #000;
+  --color-text: #fff;
+  --color-muted: #888;
+  --color-accent: #f97316;
+  --color-border: #333;
+  --font-family-mono: 'JetBrains Mono', monospace;
+}
+
+/* ===== Base Styles ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-mono);
+  @apply text-base leading-relaxed text-text bg-bg min-h-screen antialiased;
+}
+
+@layer base {
+  a {
+    @apply no-underline transition-colors duration-200;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold leading-tight;
+}
+
+h1 {
+  @apply text-3xl;
+}
+
+h2 {
+  @apply text-2xl;
+}
+
+h3 {
+  @apply text-xl;
+}
+
+p {
+  @apply mb-4;
+}
+
+ul {
+  @apply list-none;
+}
+
+img {
+  @apply max-w-full h-auto;
+}
+
+::selection {
+  @apply bg-accent text-bg;
+}
+
+hr {
+  @apply border-none border-t border-border mb-8;
+}
+
+/* ===== ASCII-style Card Borders ===== */
+.ascii-card {
+  @apply border border-border p-4 mb-4 relative transition-colors duration-200;
+}
+
+.ascii-card:hover {
+  @apply border-muted;
+}
+
+.ascii-card::before {
+  content: '+';
+  @apply absolute -top-2 -left-2 bg-bg px-1 text-border text-sm;
+}
+
+.ascii-card::after {
+  content: '+';
+  @apply absolute -bottom-2 -right-2 bg-bg px-1 text-border text-sm;
+}
+
+/* ===== Hide ASCII decorations on small screens ===== */
+@media (max-width: 480px) {
+  .ascii-card::before,
+  .ascii-card::after {
+    @apply hidden;
+  }
+}
+
+/* ===== Post Content Styling (for Markdown) ===== */
+.post-content {
+  @apply leading-loose;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  @apply mt-8 mb-4;
+}
+
+.post-content p {
+  @apply mb-6;
+}
+
+.post-content ul,
+.post-content ol {
+  @apply ml-6 mb-6 list-disc;
+}
+
+.post-content li {
+  @apply mb-2;
+}
+
+.post-content a {
+  @apply text-accent underline underline-offset-2 hover:no-underline;
+}
+
+.post-content code {
+  @apply bg-border px-1.5 py-0.5 rounded text-sm;
+}
+
+.post-content pre {
+  @apply bg-border p-4 rounded overflow-x-auto mb-6;
+}
+
+.post-content pre code {
+  @apply bg-transparent p-0;
+}
+
+.post-content blockquote {
+  @apply border-l-2 border-accent pl-4 ml-0 mb-6 text-muted italic;
+}
