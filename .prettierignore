@@ -33,6 +33,3 @@ coverage/
 *.generated.*
 *.min.js
 *.min.css
-
-# Markdown with frontmatter (causes Prettier parsing errors)
-*.md

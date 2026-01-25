@@ -10,7 +10,7 @@ export default function About() {
         <p className="mb-6">
           On the side I like to tinker with modding video games.
           I use open source tools to boot custom firmware onto gaming consoles,
-          modifying game assets, and even developing my own open source tools to
+          modify game assets, and occasionally develop my own open source tools to
           streamline these processes.
         </p>
 

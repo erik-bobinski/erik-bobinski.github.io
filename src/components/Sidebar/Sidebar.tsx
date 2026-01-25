@@ -50,7 +50,7 @@ export default function Sidebar() {
     <aside className="flex flex-col gap-8 md:items-start md:text-left items-center text-center">
       <div className="flex flex-col md:items-start items-center">
         <img
-          className="w-[150px] h-[150px] rounded-full object-cover mb-4 grayscale-[20%]"
+          className="w-[150px] h-[150px] rounded-full object-cover mb-4 grayscale-20"
           src="/images/erik.jpg"
           alt="Erik Bobinski"
         />
