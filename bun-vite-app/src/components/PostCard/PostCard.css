@@ -1,0 +1,29 @@
+.post-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.post-card:hover .post-card-title {
+  color: var(--accent-color);
+}
+
+.post-card-date {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.post-card-description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}

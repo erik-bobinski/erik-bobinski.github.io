@@ -1,0 +1,22 @@
+#recent-posts {
+  margin-bottom: 3rem;
+}
+
+#recent-posts h2 {
+  margin-bottom: 1.5rem;
+}
+
+.recent-posts-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.no-posts {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.no-posts p {
+  margin: 0;
+}
